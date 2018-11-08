@@ -9,9 +9,29 @@ Một số ứng dụng:
 2. Training model
 3. Runing Test
 ### 1. Thiết lập môi trường
+
    Chúng tôi sử dụng gói [Anaconda](https://www.anaconda.com/download/) để cài đặt môi trường cho dự án Colorize.
 Để cài đặt môi trường [Tensorflow](https://www.tensorflow.org/tutorials/), mở Anaconda Prompt nhập dòng lệnh:
-`conda create -n tensorflow1 pip python=3.5`
+
+`(base) C:\Users\MyPC> conda create -n tensorflow1 pip python=3.5`
+
 Sau đó kích hoạt môi trường:
-`activate tensorflow1`
+
+`(base) C:\Users\MyPC> activate tensorflow1`
+
+    `(tensorflow1) C:\Users\MyPC>`
+
 và cài đặt thêm một số gói tiện ích khác dưới đây:
+
+`(tensorflow1) C:\> pip install pillow`
+
+`(tensorflow1) C:\> pip install jupyter`
+
+`(tensorflow1) C:\> pip install matplotlib`
+
+`(tensorflow1) C:\> pip install opencv-python`
+
+`(tensorflow1) C:\> pip install Flask`
+
+`(tensorflow1) C:\> pip install Keras`
+
