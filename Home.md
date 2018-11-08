@@ -5,8 +5,13 @@ Một số ứng dụng:
 * Ứng dụng trong việc truyền ảnh, giảm dung lượng truyền nếu chỉ cần truyền ảnh đen trắng và đến đích mới tô màu...
 
 ## Hướng dẫn cài đặt
-1. Thiết lập môi trường Anaconda
+1. Thiết lập môi trường
 2. Training model
 3. Runing Test
-### Thiết lập môi trường
-   Chúng tôi sử dụng gói [Anaconda](https://www.anaconda.com/download/)
+### 1. Thiết lập môi trường
+   Chúng tôi sử dụng gói [Anaconda](https://www.anaconda.com/download/) để cài đặt môi trường cho dự án Colorize.
+Để cài đặt môi trường [Tensorflow](https://www.tensorflow.org/tutorials/), mở Anaconda Prompt nhập dòng lệnh:
+`conda create -n tensorflow1 pip python=3.5`
+Sau đó kích hoạt môi trường:
+`activate tensorflow1`
+và cài đặt thêm một số gói tiện ích khác dưới đây:
