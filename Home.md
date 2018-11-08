@@ -9,4 +9,4 @@ Một số ứng dụng:
 2. Training model
 3. Runing Test
 ### Thiết lập môi trường
-   Chúng tôi sử dụng gói  
+   Chúng tôi sử dụng gói [Anaconda](https://www.anaconda.com/download/)
