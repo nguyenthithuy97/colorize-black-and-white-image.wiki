@@ -57,7 +57,7 @@ Bước 3: Chạy test.py
 
 Màn hình hiển thị yêu cầu nhập tên ảnh trong thư mục images, Kết quả:
 
- 
+![result ](https://www.dropbox.com/s/49t5nqaf7fo1h05/rose.PNG?dl=0)
 
 
 
